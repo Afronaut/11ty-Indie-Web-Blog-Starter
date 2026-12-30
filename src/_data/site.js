@@ -17,14 +17,13 @@ export default {
     name: "Your Name",
     url: "https://example.com",
     photo: "/assets/images/author.jpg",
-    email: "mail@brennanbrown.ca",
+    email: "your@email.com",
     bio: "A short bio about you, shown on /about and in the post author card.",
     // rel="me" links. Used to verify your identity across sites (e.g. for
     // IndieAuth) and rendered in <head> and the footer h-card.
     relMe: [
-      "mailto:mail@brennanbrown.ca",
-      "https://mastodon.social/@brennanbrown",
-      "https://github.com/brennanbrown"
+      "mailto:your@email.com",
+      "https://github.com/youruser"
     ]
   },
 
@@ -51,14 +50,6 @@ export default {
   // visitor. Edit or disable it once your own site's copy replaces it.
   // Dismissing it is remembered in localStorage (progressive enhancement:
   // with JS off, it always shows, and there's no dismiss button).
-  hero: {
-    enabled: true,
-    title: "Welcome to the IndieWeb 11ty Starter",
-    body: "This is a minimal Eleventy starter for getting into the IndieWeb: microformats, webmentions, RSS, and build-time search, with no client-side JavaScript. Replace this hero and the rest of src/_data/site.js with your own once you're ready.",
-    features: "IndieWeb microformats (h-card/h-entry) · sending &amp; receiving webmentions · RSS + JSON feeds · build-time search via Pagefind · CSS-only dark mode · no client-side JavaScript.",
-    ctaText: "Read the README",
-    ctaUrl: "https://github.com/brennanbrown/11ty-Indie-Web-Blog-Starter#readme"
-  },
 
   webmention: {
     enabled: true,
